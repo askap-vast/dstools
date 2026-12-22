@@ -29,7 +29,7 @@ mpl-point-clicker = "^0.4.1"
 radio-beam = "^0.3.8"
 fixms = "^0.4.0"
 python-casacore = "^3.6.1"
-rm-lite = "^2025.4.0"
+rm-lite = ">=0.33,<0.34"
 cal-cabb = "^0.1.0"
 
 [tool.poetry.scripts]
